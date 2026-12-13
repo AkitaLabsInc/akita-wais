@@ -4,7 +4,7 @@
 
 A WAIS server shares files from a local directory. Users browse sources, search filenames, and preview, open, or save files with the web console. A terminal client can also browse and retrieve files. WAIS checks completed downloads against a SHA-256 digest. When both ends use a compatible content store, an interrupted transfer can reuse verified blocks.
 
-Akita Labs Inc. publishes the beta. It supplies installers for Windows, macOS, Linux, FreeBSD, NetBSD, and OpenBSD to authorized GitHub accounts. The public product page lists the current beta version, exact platform requirements, installation steps, and licensing.
+Akita Labs Inc. publishes Akita WAIS to authorized GitHub accounts. Download version 0.8.0b5 for Linux and version 0.8.0b4 for Windows, macOS, FreeBSD, NetBSD, and OpenBSD. One Linux x86-64 archive supports Arch Linux, CachyOS, Fedora 44 and 45, RHEL and Rocky Linux 9.4+ and 10, and Ubuntu 24.04. It selects a matching CPython 3.12, 3.13, or 3.14 build. Fedora 45 uses the parallel Python 3.14 package.
 
 ## Product information
 

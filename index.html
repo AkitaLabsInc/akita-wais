@@ -43,8 +43,8 @@
         "description": "Akita WAIS lets teams publish searchable document catalogs, preview files, and retrieve verified downloads over private mesh networks.",
         "url": "https://akitalabsinc.github.io/akita-wais/",
         "applicationCategory": "CommunicationApplication",
-        "operatingSystem": "Windows, macOS, Linux, FreeBSD, NetBSD, OpenBSD",
-        "softwareVersion": "0.8.0b4",
+        "operatingSystem": "Windows, macOS, Arch Linux, CachyOS, Fedora, Red Hat Enterprise Linux, Rocky Linux, Ubuntu, FreeBSD, NetBSD, OpenBSD",
+        "softwareVersion": "0.8.0b5",
         "softwareRequirements": "A configured mesh network and the CPython version listed for your installer",
         "keywords": ["document catalogs", "private mesh networks", "off-grid document sharing", "resumable file transfer", "verified downloads"],
         "featureList": ["Searchable document catalogs", "Encrypted file transfers", "SHA-256 download verification", "Resumable downloads with a compatible content store", "Browser-based file previews"],
@@ -113,7 +113,7 @@
       <div class="container">
         <div class="download-intro">
           <div>
-            <p class="label release-label">Beta <span>0.8.0b4</span></p>
+            <p class="label release-label">Linux beta <span>0.8.0b5</span></p>
             <h2 id="downloads-title">Download Akita WAIS</h2>
             <p>Choose the installer and system-wide Python version for your platform.</p>
           </div>
@@ -144,9 +144,9 @@
               <td>CPython 3.13</td>
             </tr>
             <tr>
-              <th scope="row">Linux <span>Ubuntu 24.04 · x86-64</span></th>
-              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-linux_x86_64-installer.tar.gz" aria-label="Download the Linux installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
-              <td>CPython 3.13</td>
+              <th scope="row">Linux <span>x86-64 · Arch Linux, CachyOS, Fedora, RHEL, Rocky Linux, Ubuntu</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b5/akita-wais-0.8.0b5-linux_x86_64-installer.tar.gz" aria-label="Download the Linux installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.12, 3.13, or 3.14</td>
             </tr>
             <tr>
               <th scope="row">FreeBSD <span>14.5 · amd64</span></th>
@@ -165,7 +165,7 @@
             </tr>
           </tbody>
         </table>
-        <p class="release-note">Download <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/SHA256SUMS"><code>SHA256SUMS</code></a> for verification and <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/INSTALL.txt"><code>INSTALL.txt</code></a> for full setup instructions. Managed-deployment wheels are available on GitHub Releases.</p>
+        <p class="release-note">Linux installers are <strong>0.8.0b5</strong>. See the <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b5/INSTALL.txt">Linux installation guide</a> and <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b5/SHA256SUMS">Linux checksums</a>. For Windows, macOS, and BSD, use the <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/tag/v0.8.0b4">0.8.0b4 downloads</a> for the installation guide and checksums.</p>
       </div>
     </section>
 
@@ -185,10 +185,10 @@
         </article>
         <article>
           <h3>Linux and BSD</h3>
-          <p>Extract the archive and run <code>sudo ./install.sh</code> from the extracted folder. See <code>INSTALL.txt</code> for BSD dependencies and startup options.</p>
+          <p>Extract the archive and run <code>sudo ./install.sh</code> from the extracted folder. See <code>INSTALL.txt</code> for distribution-specific dependencies and startup options. Fedora 45 uses the parallel Python 3.14 package.</p>
         </article>
       </div>
-      <p class="setup-note">Configure your mesh network before starting a catalog. The web console opens locally at <code>http://127.0.0.1:5000</code>.</p>
+      <p class="setup-note">Setup configures local network discovery. The web console opens locally at <code>http://127.0.0.1:5000</code>.</p>
     </section>
 
     <section class="product section" id="capabilities" aria-labelledby="capabilities-title">
