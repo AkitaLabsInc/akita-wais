@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="mark-title">
+  <title id="mark-title">WAIS mark</title>
+  <rect width="64" height="64" rx="14" fill="#102c23"/>
+  <path fill="#e7faee" d="M8 18h9.4l6.3 17.7L30.2 22h8.4l-11 24h-9.3Z"/>
+  <path fill="#72eba7" d="M32.9 36.5h7.4L47 18h9L45.6 46h-9.2Z"/>
+</svg>

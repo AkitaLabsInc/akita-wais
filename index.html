@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en-CA" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Akita WAIS is a Wide Area Information Server for Reticulum. Publish searchable document catalogs, preview files, and resume verified downloads over a mesh.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f4f6f0">
+  <title>Akita WAIS | Mesh Document Delivery for Reticulum</title>
+  <link rel="canonical" href="https://akitalabsinc.github.io/akita-wais/">
+  <link rel="icon" href="assets/mark.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Akita WAIS">
+  <meta property="og:title" content="Akita WAIS | Mesh Document Delivery for Reticulum">
+  <meta property="og:description" content="Akita WAIS is a Wide Area Information Server for Reticulum. Publish searchable document catalogs, preview files, and resume verified downloads over a mesh.">
+  <meta property="og:url" content="https://akitalabsinc.github.io/akita-wais/">
+  <meta property="og:image" content="https://akitalabsinc.github.io/akita-wais/assets/akita-wais-social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Akita WAIS logo and a screenshot of the Cedar Ridge Field Library document catalog">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://akitalabsinc.github.io/akita-wais/#webpage",
+        "url": "https://akitalabsinc.github.io/akita-wais/",
+        "name": "Akita WAIS | Mesh Document Delivery for Reticulum",
+        "inLanguage": "en-CA",
+        "mainEntity": { "@id": "https://akitalabsinc.github.io/akita-wais/#software" },
+        "publisher": { "@id": "https://akitalabs.ca/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://akitalabsinc.github.io/akita-wais/#software",
+        "name": "Akita WAIS",
+        "description": "A decentralized Wide Area Information Server for Reticulum that publishes searchable document catalogs and retrieves verified files over private mesh networks.",
+        "url": "https://akitalabsinc.github.io/akita-wais/",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Windows, macOS, Linux, FreeBSD, NetBSD, OpenBSD",
+        "softwareVersion": "0.8.0b4",
+        "softwareRequirements": "A configured Reticulum network and the CPython version listed for your installer",
+        "keywords": ["Reticulum", "Wide Area Information Server", "private mesh network", "off-grid document sharing", "resumable file transfer"],
+        "featureList": ["Searchable document catalogs", "Encrypted file transfers", "SHA-256 download verification", "Resumable downloads with a compatible content store", "Browser-based file previews"],
+        "screenshot": [
+          "https://akitalabsinc.github.io/akita-wais/assets/console.png",
+          "https://akitalabsinc.github.io/akita-wais/assets/console-table.webp",
+          "https://akitalabsinc.github.io/akita-wais/assets/console-toolpath.webp",
+          "https://akitalabsinc.github.io/akita-wais/assets/console-model.webp"
+        ],
+        "publisher": { "@id": "https://akitalabs.ca/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://akitalabs.ca/#organization",
+        "name": "Akita Labs Inc.",
+        "url": "https://akitalabs.ca/",
+        "email": "info@akitalabs.ca",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4551 Zimmerman Avenue",
+          "addressLocality": "Niagara Falls",
+          "addressRegion": "ON",
+          "addressCountry": "CA"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Akita WAIS home">
+        <img src="assets/logo.svg" width="177" height="64" alt="">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#downloads">Downloads</a>
+        <a href="#setup">Installation</a>
+        <a href="#licensing">Licensing</a>
+      </nav>
+      <a class="button button-outline header-access" href="https://akitalabs.ca/#contact">Request beta access <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="label">Private mesh document delivery</p>
+        <h1 id="hero-title">Keep critical documents <em>within reach.</em></h1>
+        <p class="intro">Akita WAIS is a decentralized Wide Area Information Server for Reticulum. Publish a searchable document catalog and retrieve verified files over a private mesh, even where internet access is limited.</p>
+        <div class="actions">
+          <a class="button button-dark" href="#downloads">Find your installer <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#capabilities">Explore WAIS <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img class="hero-terrain" src="assets/mesh-valley.webp" alt="" width="1536" height="1024" fetchpriority="high">
+        <a class="hero-console" href="#screenshots">
+          <img src="assets/console.png" alt="" width="1360" height="886">
+          <span>Explore the web console <span aria-hidden="true">↓</span></span>
+        </a>
+      </figure>
+    </section>
+
+    <section class="downloads section" id="downloads" aria-labelledby="downloads-title">
+      <div class="container">
+        <div class="download-intro">
+          <div>
+            <p class="label release-label">Beta <span>0.8.0b4</span></p>
+            <h2 id="downloads-title">Download Akita WAIS</h2>
+            <p>Choose the installer and system-wide Python version for your platform.</p>
+          </div>
+          <div class="release-action">
+            <a class="button button-accent" href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases">Open GitHub releases <span aria-hidden="true">↗</span></a>
+            <p>Sign in with an authorized GitHub account. <a href="https://akitalabs.ca/#contact">Request access</a>.</p>
+          </div>
+        </div>
+
+        <table class="platform-table">
+          <caption class="visually-hidden">Akita WAIS beta installers and requirements</caption>
+          <thead>
+            <tr>
+              <th scope="col">Platform</th>
+              <th scope="col">Download</th>
+              <th scope="col">Required Python</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Windows <span>x64</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-win_amd64-installer.exe" aria-label="Download the Windows installer (.exe)"><code>.exe</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.13</td>
+            </tr>
+            <tr>
+              <th scope="row">macOS <span>Apple silicon &amp; Intel</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-macosx_10_13_universal2-installer.pkg" aria-label="Download the macOS installer (.pkg)"><code>.pkg</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.13</td>
+            </tr>
+            <tr>
+              <th scope="row">Linux <span>Ubuntu 24.04 · x86-64</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-linux_x86_64-installer.tar.gz" aria-label="Download the Linux installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.13</td>
+            </tr>
+            <tr>
+              <th scope="row">FreeBSD <span>14.5 · amd64</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-freebsd_14_5_release_amd64-installer.tar.gz" aria-label="Download the FreeBSD installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.12</td>
+            </tr>
+            <tr>
+              <th scope="row">NetBSD <span>11.1 · amd64</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-netbsd_11_1_amd64-installer.tar.gz" aria-label="Download the NetBSD installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.13</td>
+            </tr>
+            <tr>
+              <th scope="row">OpenBSD <span>8.0 · amd64</span></th>
+              <td><a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/akita-wais-0.8.0b4-openbsd_8_0_amd64-installer.tar.gz" aria-label="Download the OpenBSD installer (.tar.gz)"><code>.tar.gz</code> <span aria-hidden="true">↓</span></a></td>
+              <td>CPython 3.14</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="release-note">Download <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/SHA256SUMS"><code>SHA256SUMS</code></a> for verification and <a href="https://github.com/AkitaLabsInc/akita-wais-downloads/releases/download/v0.8.0b4/INSTALL.txt"><code>INSTALL.txt</code></a> for full setup instructions. Managed-deployment wheels are available on GitHub Releases.</p>
+      </div>
+    </section>
+
+    <section class="container section setup" id="setup" aria-labelledby="setup-title">
+      <div class="section-heading">
+        <h2 id="setup-title">Install Akita WAIS</h2>
+        <p>You’ll need administrator access and the matching system-wide Python version. Setup uses your configured Python package index to install dependencies.</p>
+      </div>
+      <div class="setup-grid">
+        <article>
+          <h3>Windows</h3>
+          <p>Install Python for all users, then run the WAIS setup executable. The wizard offers an option to start the catalog at boot.</p>
+        </article>
+        <article>
+          <h3>macOS</h3>
+          <p>Open the installer package. To enable catalog startup after configuration, run <code>sudo /usr/local/sbin/akita-wais-setup enable</code>.</p>
+        </article>
+        <article>
+          <h3>Linux and BSD</h3>
+          <p>Extract the archive and run <code>sudo ./install.sh</code> from the extracted folder. See <code>INSTALL.txt</code> for BSD dependencies and startup options.</p>
+        </article>
+      </div>
+      <p class="setup-note">Configure your Reticulum interfaces before starting a catalog. The web console opens locally at <code>http://127.0.0.1:5000</code>.</p>
+    </section>
+
+    <section class="product section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="container product-inner">
+        <div>
+          <h2 id="capabilities-title">A document library on your mesh.</h2>
+          <dl class="features">
+            <div>
+              <dt>Publish and discover</dt>
+              <dd>Share a directory from a WAIS server. Clients discover catalogs over Reticulum and search filenames from the web console or terminal client.</dd>
+            </div>
+            <div>
+              <dt>Verify every download</dt>
+              <dd>Clients retrieve files over encrypted links and verify the SHA-256 digest of each completed download before saving it.</dd>
+            </div>
+            <div>
+              <dt>Resume interrupted transfers</dt>
+              <dd>When both ends use a compatible content store, WAIS reuses verified blocks and retrieves the rest when the connection returns.</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="product-preview">
+          <a href="assets/console.png">
+            <img src="assets/console.png" alt="Akita WAIS console displaying the Cedar Ridge Field Library catalog with View, Open, and Save actions" width="1360" height="886" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Browse and search the Cedar Ridge Field Library sample catalog.</figcaption>
+        </figure>
+      </div>
+      <div class="container screenshots" id="screenshots">
+        <div class="section-heading">
+          <h3>Preview files in the web console</h3>
+          <p>Open PDFs, view drawings, read spreadsheets as tables, and inspect selected CAD and manufacturing files before saving a local copy.</p>
+        </div>
+        <div class="screenshot-grid">
+          <figure class="product-preview">
+            <a href="assets/console-table.webp">
+              <img src="assets/console-table.webp" alt="WAIS displaying a CSV inspection log as a table with site, component, reading, and status columns" width="1360" height="790" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>CSV inspection log</strong> Read field records and sensor readings as a table.</figcaption>
+          </figure>
+          <figure class="product-preview">
+            <a href="assets/console-toolpath.webp">
+              <img src="assets/console-toolpath.webp" alt="WAIS preview of a G-code plate layout showing darker cutting moves and lighter travel moves" width="1360" height="922" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>G-code toolpath</strong> Inspect an XY preview of cutting and travel moves.</figcaption>
+          </figure>
+          <figure class="product-preview">
+            <a href="assets/console-model.webp">
+              <img src="assets/console-model.webp" alt="WAIS showing a shaded 3D STL model of a relay spacer" width="1360" height="922" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>STL model</strong> Drag to rotate a shaded model in the console.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section use-cases" aria-labelledby="use-cases-title">
+      <div class="section-heading">
+        <h2 id="use-cases-title">Document sharing in the field</h2>
+        <p>Give people a way to find the files they need when the internet connection is slow, intermittent, or unavailable.</p>
+      </div>
+      <div class="setup-grid">
+        <article>
+          <h3>Field operations</h3>
+          <p>Keep procedures, drawings, and parts lists available from a site catalog for crews working away from the office.</p>
+        </article>
+        <article>
+          <h3>Remote monitoring</h3>
+          <p>Share inspection records and sensor logs from a field station so researchers or maintenance teams can review them over the mesh.</p>
+        </article>
+        <article>
+          <h3>Community libraries</h3>
+          <p>Publish reference guides, training materials, and local notices from a community node where internet coverage is limited.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq section" id="questions" aria-labelledby="questions-title">
+      <div class="container faq-inner">
+        <h2 id="questions-title">Common questions</h2>
+        <div class="faq-list">
+          <div>
+            <h3>Does Akita WAIS need internet access?</h3>
+            <p>A configured Reticulum mesh can carry catalog traffic without a public internet connection. Plan to obtain the installer and its Python dependencies before deploying offline.</p>
+          </div>
+          <div>
+            <h3>Where are the shared documents stored?</h3>
+            <p>The WAIS server shares files from a directory you choose. The original files stay on that server’s filesystem, and clients can save verified copies locally.</p>
+          </div>
+          <div>
+            <h3>Can I restrict who accesses a catalog?</h3>
+            <p>Enable authenticated access on the WAIS server and allowlist the Reticulum identities of the clients that should be able to list, search, and retrieve files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section licensing" id="licensing" aria-labelledby="licensing-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="licensing-title">Beta licensing</h2>
+          <p>Akita Labs Inc. licenses the beta and provides download access to authorized users.</p>
+        </div>
+        <a class="button button-outline" href="https://akitalabs.ca/#contact">Contact Akita Labs <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="plan-grid">
+        <article>
+          <h3>Personal</h3>
+          <p class="plan-price">Free</p>
+          <p>For individual, noncommercial use.</p>
+        </article>
+        <article>
+          <h3>K–12 Education</h3>
+          <p class="plan-price">Free</p>
+          <p>For eligible K–12 schools and districts.</p>
+        </article>
+        <article>
+          <h3>Enterprise &amp; Government</h3>
+          <p class="plan-price">Paid license</p>
+          <p>For businesses and government agencies.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <a class="brand" href="./" aria-label="Akita WAIS home">
+        <img src="assets/logo.svg" width="177" height="64" alt="">
+      </a>
+      <div class="footer-contact">
+        <p class="footer-publisher"><a href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a></p>
+        <address>
+          <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a><br>
+          4551 Zimmerman Avenue<br>
+          Niagara Falls, ON, Canada
+        </address>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

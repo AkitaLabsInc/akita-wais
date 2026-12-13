@@ -1,0 +1,15 @@
+# Akita WAIS
+
+> Akita WAIS is a decentralized Wide Area Information Server for Reticulum. It lets teams publish and discover searchable document catalogs and retrieve verified files over private mesh networks.
+
+A WAIS server shares files from a local directory. Users browse sources, search filenames, and preview, open, or save files with the web console. A terminal client can also browse and retrieve files. WAIS checks completed downloads against a SHA-256 digest. When both ends use a compatible content store, an interrupted transfer can reuse verified blocks.
+
+Akita Labs Inc. publishes the beta. It supplies installers for Windows, macOS, Linux, FreeBSD, NetBSD, and OpenBSD to authorized GitHub accounts. The public product page lists the current beta version, exact platform requirements, installation steps, and licensing.
+
+## Product information
+
+- [Akita WAIS](https://akitalabsinc.github.io/akita-wais/): Product overview and how document delivery works.
+- [Download and platform requirements](https://akitalabsinc.github.io/akita-wais/#downloads): Beta installers and required CPython versions.
+- [Web console screenshots](https://akitalabsinc.github.io/akita-wais/#screenshots): Examples of table, toolpath, and 3D model previews.
+- [Beta licensing and access](https://akitalabsinc.github.io/akita-wais/#licensing): Personal, K–12 education, and commercial licensing.
+- [Akita Labs Inc.](https://akitalabs.ca/): Publisher and contact. Email info@akitalabs.ca.
