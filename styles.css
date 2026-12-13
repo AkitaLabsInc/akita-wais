@@ -153,10 +153,8 @@ h1 em { display: block; color: var(--blue); font-style: normal; }
 
 .downloads { background: linear-gradient(115deg, var(--night), #243a88); color: #fff; }
 .download-intro { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 1.5rem 2rem; }
-.release-label { display: flex; align-items: center; gap: .7rem; color: var(--accent); }
-.release-label span { color: var(--night-muted); text-transform: none; }
-.download-intro h2 { margin-block: .55rem .65rem; }
-.download-intro p:not(.label), .release-note { color: var(--night-muted); }
+.download-intro h2 { margin-bottom: .65rem; }
+.download-intro p, .release-note { color: var(--night-muted); }
 .release-action { max-width: 18.5rem; }
 .release-action p { margin-top: .55rem; font-size: .84rem; }
 .release-action a:not(.button):hover, .release-note a:hover { color: var(--accent); }
@@ -182,7 +180,6 @@ h1 em { display: block; color: var(--blue); font-style: normal; }
 .setup-grid article, .plan-grid article { padding: 1.1rem 1.25rem; border: 1px solid var(--rule); border-top: 3px solid var(--blue); background: #fafcf8; }
 .setup-grid p, .plan-grid p { margin-top: .55rem; color: var(--muted); }
 .setup-grid code { overflow-wrap: anywhere; }
-.setup-note { margin-top: 1rem; padding: 1rem 1.2rem; border-left: .2rem solid var(--blue); background: var(--panel); }
 
 .product { background: var(--panel); border-block: 1px solid var(--rule); }
 .product-inner { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(2rem, 5vw, 4.5rem); }
