@@ -1,6 +1,6 @@
 # Akita WAIS
 
-> Akita WAIS is a decentralized Wide Area Information Server for Reticulum. It lets teams publish and discover searchable document catalogs and retrieve verified files over private mesh networks.
+> Akita WAIS lets teams publish and discover searchable document catalogs and retrieve verified files over private mesh networks.
 
 A WAIS server shares files from a local directory. Users browse sources, search filenames, and preview, open, or save files with the web console. A terminal client can also browse and retrieve files. WAIS checks completed downloads against a SHA-256 digest. When both ends use a compatible content store, an interrupted transfer can reuse verified blocks.
 
