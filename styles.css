@@ -104,8 +104,7 @@ code { font: .9em var(--mono); }
   letter-spacing: .075em;
   text-transform: uppercase;
 }
-.hero-copy .label { display: inline-block; padding-bottom: .42rem; border-bottom: 2px solid var(--blue); }
-h1 { max-width: 12ch; margin-block: .85rem 1.1rem; font-size: clamp(3.55rem, 6.65vw, 6.3rem); }
+h1 { max-width: 12ch; margin-bottom: 1.1rem; font-size: clamp(3.55rem, 6.65vw, 6.3rem); }
 h1 em { display: block; color: var(--blue); font-style: normal; }
 .intro { max-width: 40ch; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.15rem); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.35rem; margin-top: 1.55rem; }
